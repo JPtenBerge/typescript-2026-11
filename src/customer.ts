@@ -1,0 +1,24 @@
+
+
+// export class Customer {
+//     buy() {
+//         console.log('kopen kopen kopen');
+//     }
+// }
+
+// named exports
+export interface Customer {
+
+}
+export class Hoi {
+
+}
+
+export function huh() {
+
+}
+
+export const config = {
+
+};
+export let baseUrl = 'qqq';
