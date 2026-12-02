@@ -55,7 +55,7 @@ interface CharCountDict {
 }
 
 let text = 'hallo ik ben jp en ik geef training vandaag';
-let dict: CharCountDict = {
+let dict: Record<string, number> = {
 	getal: 14,
 };
 // dict.bladiebla = 14;
