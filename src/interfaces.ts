@@ -58,6 +58,8 @@ let text = 'hallo ik ben jp en ik geef training vandaag';
 let dict: CharCountDict = {
 	getal: 14,
 };
+// dict.bladiebla = 14;
+dict['bladiebla'] = 14;
 
 for (let char of text) {
 	dict[char] ??= 0;
